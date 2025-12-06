@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Professional Profile</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:700|Roboto:400,700|Pacifico|Lato:400,700|Poppins:400,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+            font-family: 'Poppins', 'Lato', 'Roboto', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .profile-container {
+            max-width: 600px;
+            margin: 48px auto;
+            background: linear-gradient(135deg, #ffffff 60%, #e0c3fc 100%);
+            border-radius: 28px;
+            box-shadow: 0 10px 40px rgba(44, 62, 80, 0.18);
+            padding: 44px 38px;
+            position: relative;
+        }
+        .profile-header {
+            text-align: center;
+            margin-bottom: 32px;
+            position: relative;
+        }
+        .profile-header h1 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 2.8em;
+            color: #2d2d2d;
+            margin: 0;
+            letter-spacing: 2px;
+            text-shadow: 1px 2px 8px #e0c3fc;
+        }
+        .profile-header h2 {
+            font-family: 'Pacifico', cursive;
+            font-size: 1.5em;
+            color: #7f53ac;
+            margin: 12px 0 0 0;
+            text-shadow: 1px 2px 8px #fda085;
+        }
+        .profile-img {
+            display: block;
+            margin: 0 auto 22px auto;
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 6px 24px rgba(44, 62, 80, 0.15);
+            border: 5px solid #7f53ac;
+            transition: transform 0.3s;
+        }
+        .profile-img:hover {
+            transform: scale(1.07) rotate(-2deg);
+        }
+        .profile-section {
+            margin-bottom: 26px;
+            background: #f7f7fa;
+            border-radius: 12px;
+            padding: 18px 22px;
+            box-shadow: 0 2px 8px rgba(127, 83, 172, 0.07);
+            transition: box-shadow 0.3s;
+        }
+        .profile-section:hover {
+            box-shadow: 0 4px 16px rgba(127, 83, 172, 0.13);
+        }
+        .profile-section h3 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            color: #f76b1c;
+            font-size: 1.2em;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .profile-section p, .profile-section ul {
+            font-family: 'Lato', 'Roboto', Arial, sans-serif;
+            color: #444;
+            font-size: 1.05em;
+            margin: 0 0 10px 0;
+        }
+        .profile-section ul {
+            list-style: circle inside;
+            padding-left: 0;
+        }
+        .profile-section ul li {
+            margin-bottom: 6px;
+        }
+        .contact-info {
+            background: linear-gradient(90deg, #7f53ac 0%, #f76b1c 100%);
+            color: #fff;
+            border-radius: 12px;
+            padding: 16px 24px;
+            font-size: 1.12em;
+            margin-top: 28px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(127, 83, 172, 0.09);
+        }
+        .contact-info a {
+            color: #fff;
+            text-decoration: underline;
+            margin-right: 18px;
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-weight: 700;
+            transition: color 0.2s;
+        }
+        .contact-info a:hover {
+            color: #f6d365;
+        }
+        .contact-info a:last-child {
+            margin-right: 0;
+        }
+        .badge {
+            display: inline-block;
+            background: linear-gradient(90deg, #fda085 0%, #f6d365 100%);
+            color: #fff;
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 0.95em;
+            padding: 4px 12px;
+            border-radius: 16px;
+            margin: 0 4px;
+            box-shadow: 0 2px 6px rgba(127, 83, 172, 0.09);
+        }
+        @media (max-width: 700px) {
+            .profile-container {
+                padding: 18px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <div class="profile-header">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Profile Photo" class="profile-img">
+            <h1>Yash Singh suryavanshi</h1>
+            <h2>Web Developer & Designer</h2>
+            <span class="badge">Creative</span>
+            <span class="badge">Team Player</span>
+            <span class="badge">Problem Solver</span>
+        </div>
+        <div class="profile-section">
+            <h3>About Me</h3>
+            <p>
+                Hi! I'm Yash, a passionate web developer with a love for creative design and problem solving. I enjoy building beautiful, responsive websites and learning new technologies. My goal is to deliver engaging user experiences and innovative solutions.
+            </p>
+        </div>
+        <div class="profile-section">
+            <h3>Skills</h3>
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>React & Vue.js</li>
+                <li>UI/UX Design</li>
+                <li>Responsive Web Development</li>
+                <li>Figma & Adobe XD</li>
+            </ul>
+        </div>
+        <div class="profile-section">
+            <h3>Hobbies</h3>
+            <ul>
+                <li>Photography</li>
+                <li>Traveling</li>
+                <li>Reading</li>
+                <li>Music</li>
+                <li>Chess</li>
+            </ul>
+        </div>
+        <div class="contact-info">
+            <span>Email: johndoe@email.com</span><br>
+            <a href="https://linkedin.com/in/johndoe" target="_blank">LinkedIn</a>
+            <a href="https://github.com/johndoe" target="_blank">GitHub</a>
+            <a href="tel:+1234567890">Call</a>
+        </div>
+    </div>
+</body>
+</html>
